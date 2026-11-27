@@ -1,0 +1,71 @@
+[
+  {
+    "at": 1,
+    "seen": 1,
+    "kind": "candidate",
+    "record": {
+      "school": "river",
+      "candidate": "17",
+      "person": "a17",
+      "channel": "campus",
+      "exam": "optic-1",
+      "proof_level": "basic"
+    },
+    "cursor": 1
+  },
+  {
+    "at": 2,
+    "seen": 2,
+    "kind": "candidate",
+    "record": {
+      "school": "forest",
+      "candidate": "17",
+      "person": "b17",
+      "channel": "joint",
+      "exam": "optic-1",
+      "proof_level": "in-person"
+    },
+    "cursor": 2
+  },
+  {
+    "at": 4,
+    "seen": 4,
+    "kind": "candidate",
+    "record": {
+      "school": "forest",
+      "candidate": "21",
+      "person": "a17",
+      "channel": "joint",
+      "exam": "optic-1",
+      "proof_level": "in-person"
+    },
+    "cursor": 3
+  },
+  {
+    "at": 22,
+    "seen": 22,
+    "kind": "link-dispute",
+    "record": {
+      "school": "forest",
+      "candidate": "21",
+      "people": [
+        "a17",
+        "b17"
+      ],
+      "reference": "r4"
+    },
+    "cursor": 4
+  },
+  {
+    "at": 32,
+    "seen": 32,
+    "kind": "link-confirmed",
+    "record": {
+      "school": "forest",
+      "candidate": "21",
+      "person": "a17",
+      "reference": "r4"
+    },
+    "cursor": 5
+  }
+]

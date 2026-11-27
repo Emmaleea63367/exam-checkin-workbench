@@ -1,0 +1,26 @@
+[
+  {
+    "at": 17,
+    "seen": 17,
+    "kind": "accommodation",
+    "record": {
+      "person": "a17",
+      "exam": "optic-1",
+      "kind": "low-bench",
+      "effective": 23
+    },
+    "cursor": 1
+  },
+  {
+    "at": 18,
+    "seen": 18,
+    "kind": "accommodation",
+    "record": {
+      "person": "b17",
+      "exam": "optic-1",
+      "kind": "screen-reader",
+      "effective": 23
+    },
+    "cursor": 2
+  }
+]
